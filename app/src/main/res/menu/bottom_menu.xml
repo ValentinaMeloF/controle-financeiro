@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+    android:id="@+id/menu_inicio"
+    android:title="Inicio"
+        android:icon="@android:drawable/ic_menu_today"
+    />
+
+    <item
+        android:id="@+id/menu_despesas"
+        android:title="Despesas"
+        android:icon="@android:drawable/ic_menu_manage"
+        />
+
+    <item
+        android:id="@+id/menu_perfil"
+        android:title="Perfil"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        />
+
+</menu>
